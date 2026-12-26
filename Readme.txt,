@@ -1,0 +1,53 @@
+EMPLOYEE MANAGEMENT SYSTEM
+
+Project Information
+
+Project Name: Employee Management System
+
+Database Name: employee_db
+
+Technology Used:
+
+- HTML
+- CSS
+- PHP
+- MySQL
+- JavaScript
+- XAMPP
+
+Main Features
+
+1. Admin Login and Logout
+2. Dashboard
+3. Add Employee
+4. View Employees
+5. Update Employee
+6. Delete Employee
+7. Search Employees
+8. Filter Employees by Status (Active/Inactive)
+9. Dashboard Statistics
+
+Installation Instructions
+
+1. Install XAMPP.
+2. Copy the Employee-management folder into htdocs.
+3. Start Apache and MySQL.
+4. Open phpMyAdmin.
+5. Create a database named employee_db.
+6. Import database.sql.
+7. Open your browser.
+8. Visit http://localhost/Employee-management/
+
+Database
+
+Database Name: employee_db
+
+SQL File: database.sql
+
+This project was developed by:
+
+1. Mohamed Mowlid Mohamed
+2. Abdifataax Omar Gahayr
+3. Sadiiq Naasir Muxumed
+4. Abdirahmaan Mohamed Yuusuf
+5. Abdirashiid Cawil Cali
